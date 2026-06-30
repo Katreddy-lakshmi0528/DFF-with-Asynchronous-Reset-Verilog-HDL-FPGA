@@ -1,8 +1,6 @@
-# DFF-with-Asynchronous-Reset-Verilog-HDL-FPGA
-implementation of a positive-edge triggered D Flip-Flop with an asynchronous active-high reset using Verilog HDL. Includes RTL design, testbench, simulation, and FPGA hardware implementation.
-# D Flip-Flop with Asynchronous Reset using Verilog
+ D Flip-Flop with Asynchronous Reset using Verilog
 
-## Overview
+ Overview
 
 This project implements a **positive-edge triggered D Flip-Flop with an asynchronous active-high reset** using **Verilog HDL**. The design was simulated using a Verilog simulator and successfully implemented on an FPGA development board.
 
@@ -10,7 +8,7 @@ The project demonstrates the basic sequential logic design flow, including HDL c
 
 ---
 
-## Features
+ Features
 
 - Positive-edge triggered D Flip-Flop
 - Asynchronous active-high reset
@@ -21,22 +19,19 @@ The project demonstrates the basic sequential logic design flow, including HDL c
 
 ---
 
-## Project Structure
+Project Structure
 
-```
-├── dff_asyn.v          # Verilog source code
-├── dff_asyn_tb.v       # Testbench
-├── constraints.xdc     # FPGA pin constraints (if applicable)
-├── simulation/         # Simulation screenshots or waveform files
-├── images/             # FPGA board and RTL screenshots
-└── README.md
-```
+dff_asyn.v          # Verilog source code
+dff_asyn_tb.v       # Testbench
+constraints.xdc     # FPGA pin constraints (if applicable)
+simulation          # Simulation screenshots or waveform files
+images              # FPGA board and RTL screenshots
+README.md
+
 
 ---
 
-## Module Description
-
-### Inputs
+Inputs
 
 | Signal | Description |
 |---------|-------------|
@@ -44,7 +39,7 @@ The project demonstrates the basic sequential logic design flow, including HDL c
 | rst | Asynchronous active-high reset |
 | d | Data input |
 
-### Output
+Output
 
 | Signal | Description |
 |---------|-------------|
@@ -52,7 +47,7 @@ The project demonstrates the basic sequential logic design flow, including HDL c
 
 ---
 
-## Working
+ Working
 
 - When **rst = 1**, the output is immediately reset to **0**.
 - When **rst = 0**, the output follows the input **d** on every rising edge of the clock.
@@ -60,21 +55,7 @@ The project demonstrates the basic sequential logic design flow, including HDL c
 
 ---
 
-## Verilog Design
-
-```verilog
-always @(posedge clk or posedge rst)
-begin
-    if (rst)
-        q0 <= 1'b0;
-    else
-        q0 <= d;
-end
-```
-
----
-
-## Simulation
+ Simulation
 
 The testbench verifies:
 
@@ -89,7 +70,7 @@ Expected behavior:
 
 ---
 
-## FPGA Implementation
+ FPGA Implementation
 
 The design was synthesized, implemented, and tested on an FPGA development board.
 
@@ -100,7 +81,7 @@ Hardware verification confirmed:
 
 ---
 
-## Tools Used
+ Tools Used
 
 - Verilog HDL
 - Xilinx Vivado (or your FPGA development tool)
@@ -108,7 +89,7 @@ Hardware verification confirmed:
 
 ---
 
-## Applications
+ Applications
 
 - Registers
 - Shift Registers
@@ -119,7 +100,7 @@ Hardware verification confirmed:
 
 ---
 
-## Learning Outcomes
+ Learning Outcomes
 
 This project helped in understanding:
 
@@ -132,7 +113,7 @@ This project helped in understanding:
 
 ---
 
-## Author
+ Author
 
 ** lakshmi Katreddy**
 
